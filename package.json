@@ -1,0 +1,8 @@
+{
+  "name": "proxy-inmuebles24",
+  "version": "1.0.0",
+  "description": "Proxy gratuito para Inmuebles24, evita error 403",
+  "main": "api/fetch.js",
+  "type": "module",
+  "license": "MIT"
+}
